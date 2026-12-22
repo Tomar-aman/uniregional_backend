@@ -11,7 +11,7 @@ export const SCREEN_TEXTS_KEY = "screenTexts";
 
 export const SCREEN_TEXTS_DEFAULTS = {
   welcomePill: "WILLKOMMEN",
-  startTitle: "Finde deinen Traumjob mit Abi Azubi",
+  startTitle: "Finde deinen Traumjob mit UniRegional",
   startBody:
     "Entdecke renommierte Unternehmen aus deiner Region mit attraktiven Praktikums-, Studien-, Fachkräfte- und Ausbildungsangeboten. Los geht's! 🚀",
   startCardTitle: "Clever informieren in deiner UniStadt!",
