@@ -2,7 +2,7 @@ import { z } from "zod";
 import { Setting } from "../models";
 
 /**
- * Texts of the app's main screens (Start, Unternehmen, Jobs, Favoriten),
+ * Texts of the app's main screens (Welcome, Start, Unternehmen, Jobs, Favoriten),
  * managed in the admin panel (App screens → Screen texts). German only:
  * the app shows them when its language is German and uses its own
  * translations otherwise.
@@ -10,6 +10,11 @@ import { Setting } from "../models";
 export const SCREEN_TEXTS_KEY = "screenTexts";
 
 export const SCREEN_TEXTS_DEFAULTS = {
+  welcomeTitle: "Weiter als Nutzer",
+  welcomeSub: "Entdecke TOP-Unternehmen und Jobs in deiner Region!",
+  welcomeBtn: "Jetzt entdecken",
+  welcomeEmployerText: "ZUGANG FÜR UNTERNEHMEN:",
+  welcomeEmployerLink: "Hier anmelden",
   welcomePill: "WILLKOMMEN",
   startTitle: "Finde deinen Traumjob mit UniRegional",
   startBody:
@@ -30,6 +35,11 @@ const title = (max = 80) => z.string().trim().min(1, "Required").max(max);
 const sub = z.string().trim().max(400);
 
 export const screenTextsBody = z.object({
+  welcomeTitle: title(),
+  welcomeSub: sub,
+  welcomeBtn: title(30),
+  welcomeEmployerText: title(60),
+  welcomeEmployerLink: title(30),
   welcomePill: title(40),
   startTitle: title(),
   startBody: sub,
